@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\newmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\newmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\newmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\newmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|c:\\users\\samau\\documents\\gym management\\gym management\\gym management\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\gym management\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A6DB2B-4D8B-4F4E-BD0D-D72DC9FB4323}|Gym Management\\Gym Management.csproj|solutionrelative:gym management\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form2.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Form2.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form2.cs",
+              "RelativeToolTip": "Gym Management\\Form2.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwFEAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:36:38.724Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Newmember.cs",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Newmember.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Newmember.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Newmember.cs",
+              "RelativeToolTip": "Gym Management\\Newmember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:20:22.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Newmember.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Newmember.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Newmember.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Newmember.cs [Design]",
+              "RelativeToolTip": "Gym Management\\Newmember.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T16:40:17.803Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form2.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Form2.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form2.cs [Design]",
+              "RelativeToolTip": "Gym Management\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:25:11.137Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form3.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Form3.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form3.cs [Design]",
+              "RelativeToolTip": "Gym Management\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:29:25.294Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form1.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Form1.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form1.cs",
+              "RelativeToolTip": "Gym Management\\Form1.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwBEAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:38:21.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form3.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Form3.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form3.cs",
+              "RelativeToolTip": "Gym Management\\Form3.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvzAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:52:20.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form1.cs",
+              "RelativeDocumentMoniker": "Gym Management\\Form1.cs",
+              "ToolTip": "C:\\Users\\samau\\Documents\\Gym Management\\Gym Management\\Gym Management\\Form1.cs [Design]",
+              "RelativeToolTip": "Gym Management\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:20:58.223Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

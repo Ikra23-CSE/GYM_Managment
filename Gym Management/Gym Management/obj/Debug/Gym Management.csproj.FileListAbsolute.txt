@@ -1,0 +1,28 @@
+E:\Codes\C#\Gym Management\Gym Management\bin\Debug\Gym Management.exe.config
+E:\Codes\C#\Gym Management\Gym Management\bin\Debug\Gym Management.exe
+E:\Codes\C#\Gym Management\Gym Management\bin\Debug\Gym Management.pdb
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym Management.csproj.AssemblyReference.cache
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym_Management.Properties.Resources.resources
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym Management.csproj.GenerateResource.cache
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym Management.csproj.CoreCompileInputs.cache
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym Management.exe
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym Management.pdb
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym Management.exe.config
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym_Management.regform.resources
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym_Management.signinform.resources
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym_Management.adminpanel.resources
+E:\Codes\C#\Gym Management\Gym Management\obj\Debug\Gym_Management.Newmember.resources
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\bin\Debug\Gym Management.exe.config
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\bin\Debug\Gym Management.exe
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\bin\Debug\Gym Management.pdb
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym Management.csproj.AssemblyReference.cache
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym Management.exe.config
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym_Management.signinform.resources
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym_Management.regform.resources
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym_Management.adminpanel.resources
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym_Management.Newmember.resources
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym_Management.Properties.Resources.resources
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym Management.csproj.GenerateResource.cache
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym Management.csproj.CoreCompileInputs.cache
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym Management.exe
+C:\Users\samau\Documents\Gym Management\Gym Management\Gym Management\obj\Debug\Gym Management.pdb
